@@ -1,0 +1,28 @@
+#query:not(:empty) {
+  margin-bottom: 32px;
+}
+.pagination {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 56px;
+}
+.pagination a {
+  border-radius: 3px;
+  font-size: 14px;
+  width: 30px;
+  text-align: center;
+  line-height: 30px;
+}
+.pagination a[aria-current] {
+  background: #dae0e8;
+}
+.pagination a:first-child,
+.pagination a:last-child {
+  background: #4d4d4d;
+  color: white;
+}
+.pagination a:hover {
+  background: #83a931;
+  color: white;
+}

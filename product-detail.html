@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Product Details | Christ</title>
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/product-detail.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <script defer src="assets/js/product.js"></script>
+    <script defer src="assets/js/storage.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/product-detail.js"></script>
+  </head>
+  <body data-page="product-detail">
+    <header></header>
+    <main>
+      <h1 class="banner">Product Details</h1>
+      <section class="wrap block detail">
+        <div class="gallery">
+          <div class="thumbs">
+            <button data-view="0" aria-label="Full view" aria-pressed="true">
+              <img alt="" /></button
+            ><button data-view="1" aria-label="Top detail" aria-pressed="false">
+              <img alt="" /></button
+            ><button
+              data-view="2"
+              aria-label="Center detail"
+              aria-pressed="false"
+            >
+              <img alt="" /></button
+            ><button
+              data-view="3"
+              aria-label="Bottom detail"
+              aria-pressed="false"
+            >
+              <img alt="" />
+            </button>
+          </div>
+          <div class="zoom"><img alt="" /></div>
+        </div>
+        <div class="info">
+          <h2></h2>
+          <div class="stars">★★★★★</div>
+          <h3></h3>
+          <p>
+            There are many variations of passages of Lorem Ipsum
+            avaable,majority have suffered alteration in some form, by injected
+            humour, or rdomised words which don’t look even slightly believable.
+          </p>
+          <form id="order">
+            <fieldset>
+              <legend>Select Color</legend>
+              <input
+                type="radio"
+                name="color"
+                aria-label="Mint"
+                title="Mint"
+                value="1"
+              /><input
+                type="radio"
+                name="color"
+                aria-label="Green"
+                title="Green"
+                value="2"
+              /><input
+                type="radio"
+                name="color"
+                aria-label="Red"
+                title="Red"
+                value="3"
+              /><input
+                type="radio"
+                name="color"
+                aria-label="Charcoal"
+                title="Charcoal"
+                value="4"
+              />
+            </fieldset>
+            <div class="quantity">
+              <button type="button" data-step="-1">−</button
+              ><input
+                aria-label="Quantity"
+                type="number"
+                min="1"
+                max="99"
+                required=""
+                value="1"
+              /><button type="button" data-step="1">+</button>
+            </div>
+            <button class="action">Add to cart</button>
+          </form>
+          <div class="tools">
+            <a id="emailFriend">✉ Email to a friend</a
+            ><span
+              ><button
+                class="wish"
+                data-wish="1"
+                aria-label="Wishlist for "
+                aria-pressed="false"
+              >
+                ♡
+              </button>
+              Wishlist</span
+            ><button id="print">▧ Print</button>
+          </div>
+          <div class="social">
+            Share :
+            <a
+              class="brand"
+              href="https://www.facebook.com/sharer/sharer.php?u="
+              aria-label="facebook"
+              target="_blank"
+              rel="noopener noreferrer"
+              >&#xf14f;</a
+            ><a
+              class="brand"
+              href="https://twitter.com/intent/tweet?url="
+              aria-label="twitter"
+              target="_blank"
+              rel="noopener noreferrer"
+              >&#xf1c1;</a
+            ><a
+              class="brand"
+              href="https://www.linkedin.com/sharing/share-offsite/?url="
+              aria-label="linkedin"
+              target="_blank"
+              rel="noopener noreferrer"
+              >&#xf17b;</a
+            ><a
+              class="brand"
+              href="https://www.instagram.com/"
+              aria-label="instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+              >&#xf16e;</a
+            ><a
+              class="brand"
+              href="https://pinterest.com/pin/create/button/?url="
+              aria-label="pinterest"
+              target="_blank"
+              rel="noopener noreferrer"
+              >&#xf196;</a
+            >
+          </div>
+        </div>
+        <div class="tabs">
+          <div>
+            <button aria-pressed="true">More info</button
+            ><button>Data sheet</button><button>Reviews</button>
+          </div>
+          <p aria-live="polite">
+            Fashion has been creating well-designed collections since 2010. The
+            brand offers feminine designs delivering stylish separates and
+            statement dresses which have since evolved into a full ready-to-wear
+            collection in which every item is a vital part of a woman's
+            wardrobe. The result? Cool, easy, chic looks with youthful elegance
+            and unmistakable signature style. All the beautiful pieces are made
+            in Italy and manufactured with the greatest attention.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>
