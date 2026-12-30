@@ -1,0 +1,158 @@
+.detail {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 60px 48px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: 20% 76%;
+  gap: 4%;
+  align-self: start;
+}
+.thumbs {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.thumbs button,
+.zoom {
+  overflow: hidden;
+}
+.thumbs button[aria-pressed="true"] {
+  outline: 2px solid var(--green);
+}
+.gallery img {
+  width: 100%;
+  transition: transform 0.35s;
+}
+.thumbs button:not(:first-child) img {
+  transform: scale(1.9);
+}
+.thumbs button:nth-child(2) img {
+  transform-origin: 50% 10%;
+}
+.thumbs button:nth-child(4) img {
+  transform-origin: 50% 90%;
+}
+.info h2 {
+  font-size: 30px;
+}
+.info h3 {
+  margin: 10px 0;
+  font-size: 24px;
+}
+.info p,
+.tabs p {
+  color: #777;
+  font-size: 14px;
+  line-height: 25px;
+}
+fieldset {
+  border: none;
+  margin: 32px 0;
+}
+legend {
+  margin-bottom: 14px;
+}
+fieldset input {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  margin-right: 10px;
+  border: none;
+  border-radius: 50%;
+  background: #51bd99;
+  cursor: pointer;
+  vertical-align: middle;
+}
+fieldset input:nth-of-type(2) {
+  background: #83a931;
+}
+fieldset input:nth-of-type(3) {
+  background: #c8001e;
+}
+fieldset input:nth-of-type(4) {
+  background: #414141;
+}
+fieldset input:checked {
+  outline: 2px solid #555;
+  outline-offset: 3px;
+}
+.quantity {
+  display: inline-flex;
+  border: 1px solid #d4d4d4;
+  margin: 0 15px 14px 0;
+}
+.quantity button {
+  width: 32px;
+}
+.quantity input {
+  width: 38px;
+  text-align: center;
+  padding: 9px 0;
+  background: none;
+  border: 0;
+  appearance: textfield;
+}
+.quantity input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #777;
+  margin: 18px 0 26px;
+}
+.tools .wish {
+  width: auto;
+  height: auto;
+  color: inherit;
+  background: none;
+  vertical-align: middle;
+}
+.tools .wish[aria-pressed="true"] {
+  color: var(--red);
+}
+.info .social {
+  font-size: 14px;
+  gap: 18px;
+}
+.tabs {
+  grid-column: 1/-1;
+}
+.tabs div {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+}
+.tabs button {
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 12px 0;
+  border-bottom: 2px solid transparent;
+}
+.tabs [aria-pressed="true"] {
+  color: var(--green);
+  border-color: currentColor;
+}
+.tabs p {
+  margin-top: 24px;
+}
+@media print {
+  header,
+  footer,
+  .tools,
+  #order,
+  .social,
+  .thumbs {
+    display: none;
+  }
+  .gallery {
+    display: block;
+  }
+}
