@@ -1,0 +1,286 @@
+@media (min-width: 1601px) {
+  .banner {
+    padding-block: 230px;
+  }
+}
+@media (max-width: 1199px) {
+  .contact {
+    width: calc(100% - 84px);
+  }
+}
+@media (max-width: 991px) {
+  .links {
+    gap: 30px;
+  }
+  .stuck .links {
+    gap: 25px;
+    font-size: 13px;
+  }
+  .top .social {
+    gap: 18px;
+  }
+  .account {
+    gap: 14px;
+  }
+  .banner {
+    padding-block: 120px;
+  }
+  .columns {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+  .products,
+  .stories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .detail {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+  .contact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 50px;
+  }
+  .contact #message {
+    padding: 0;
+    border: 0;
+  }
+  .promos {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .promos a {
+    font-size: clamp(22px, 6vw, 52px);
+  }
+  .promos span {
+    font-size: 14px;
+  }
+  .hero h2 {
+    font-size: 44px;
+  }
+  .hero h1 {
+    font-size: 80px;
+  }
+}
+@media (max-width: 767px) {
+  :root {
+    --container: 450px;
+    --top: 194px;
+    scroll-padding-top: 70px;
+  }
+  .top {
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+  }
+  .top > div {
+    flex: none;
+  }
+  #miniCart {
+    right: -26px;
+    width: min(250px, 88vw);
+  }
+  .account {
+    gap: 20px;
+  }
+  .bar {
+    height: 70px;
+  }
+  #menuToggle {
+    display: grid;
+    margin-left: -8px;
+  }
+  .stuck #menuToggle {
+    order: 2;
+    margin: 0 -8px 0 8px;
+  }
+  .stuck #searchToggle {
+    margin-left: auto;
+  }
+  #search {
+    width: min(242px, 100% - 66px);
+  }
+  .stuck #search {
+    right: 70px;
+    width: min(242px, 100% - 70px);
+  }
+  .stuck .bar.search-open > a {
+    visibility: hidden;
+  }
+  .links,
+  .stuck .links {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    transform: none;
+    background: white;
+    display: none;
+    width: 100%;
+    height: auto;
+    max-height: 62vh;
+    overflow: auto;
+    box-shadow: 0 12px 18px #0002;
+  }
+  .links.open {
+    display: block;
+  }
+  .menu-item {
+    height: auto;
+    flex-wrap: wrap;
+    border-top: 1px solid #eee;
+    padding: 0 16px;
+    line-height: 46px;
+    justify-content: space-between;
+  }
+  .menu-item a + .expand,
+  .expand span {
+    display: block;
+  }
+  .expand {
+    flex: 1;
+    text-align: left;
+  }
+  .expand span {
+    float: right;
+    font-size: 20px;
+    padding-left: 20px;
+  }
+  .submenu {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    padding: 0 15px 10px;
+  }
+
+  .banner {
+    font-size: 24px;
+    padding-block: 100px;
+  }
+  .hero {
+    padding: 100px 0;
+  }
+  .hero h2 {
+    font-size: 30px;
+  }
+  .hero h1 {
+    font-size: 50px;
+  }
+  .hero p {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .heading {
+    font-size: 30px;
+  }
+  .columns,
+  .products,
+  .stories {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .promos a {
+    font-size: 29px;
+  }
+  .promos span {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+  .newsletter form {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .contact {
+    width: calc(min(var(--container), 100%) - 24px);
+    margin-bottom: 120px;
+  }
+  .detail .tools {
+    gap: 14px;
+  }
+  .basket article,
+  .favorites article {
+    flex-wrap: wrap;
+  }
+  .basket a,
+  .favorites a {
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 479px) {
+  :root {
+    --container: 300px;
+  }
+  .banner {
+    font-size: 18px;
+    padding-block: 60px;
+  }
+  .hero {
+    padding: 80px 0;
+  }
+  .hero h2 {
+    font-size: 24px;
+  }
+  .hero h1 {
+    font-size: min(36px, 9vw);
+  }
+  .hero p {
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 20px;
+  }
+  .heading {
+    font-size: 24px;
+  }
+  .promos a {
+    font-size: 20px;
+  }
+  .promos span {
+    margin-top: 10px;
+    font-size: 10px;
+  }
+  .contact {
+    padding: 40px;
+  }
+  .contact .social {
+    gap: 18px;
+  }
+  .contact button {
+    padding-inline: 22px;
+  }
+  .contact address {
+    overflow-wrap: anywhere;
+  }
+  .detail .tabs div {
+    gap: 12px;
+  }
+  .detail .tabs button {
+    font-size: 12px;
+  }
+  .products h3 {
+    font-size: 18px;
+  }
+  .products h3 span {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+} 
+@media (min-width: 768px) {
+  .bar.search-open .links {
+    position: static;
+    transform: none;
+    margin-right: 18px;
+  }
+  .stuck .bar.search-open .links {
+    margin-left: 18px;
+  }
+  #search {
+    position: static;
+    flex: 0 1 342px;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: 10px;
+  }
+}

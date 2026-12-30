@@ -1,0 +1,211 @@
+.hero,
+.review {
+  position: relative;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  cursor: grab;
+}
+.hero:active,
+.review:active {
+  cursor: grabbing;
+}
+.hero {
+  padding: 200px 0;
+  background-image: url(../images/hero/1.jpg);
+  transition: background-image 0.5s;
+}
+@media (min-width: 1601px) {
+  .hero {
+    padding: 280px 0;
+  }
+}
+.hero.second {
+  background-image: url(../images/hero/2.jpg);
+}
+.hero div {
+  max-width: 950px;
+  padding: 0 30px;
+}
+.hero h2 {
+  font-size: 50px;
+  line-height: 1;
+  margin-bottom: 3px;
+}
+.hero h1 {
+  font-size: 100px;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+.hero p {
+  font-size: 20px;
+  line-height: 32px;
+  margin-bottom: 31px;
+}
+.hero a,
+.promos span {
+  display: inline-block;
+  padding: 10px 35px;
+  border: 2px solid;
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+.hero a:hover {
+  background: white;
+  color: #444;
+  border-color: white;
+}
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  margin: 30px auto 0;
+}
+.hero .dots {
+  position: absolute;
+  bottom: 25px;
+}
+.dots input {
+  appearance: none;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  background: transparent;
+  width: 20px;
+  height: 20px;
+  padding: 5px;
+  cursor: pointer;
+}
+.dots input:checked,
+.dots input:hover {
+  background: currentColor content-box;
+}
+.review,
+#blog {
+  background-color: #e5e9ee;
+}
+.review {
+  background-image: url(../images/bg/testimonial.png);
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  padding-inline: 6%;
+}
+.review img {
+  width: 114px;
+  border-radius: 50%;
+  margin: 0 auto 27px;
+  pointer-events: none;
+}
+blockquote {
+  font:
+    italic 20px/30px Lora,
+    Georgia,
+    serif;
+  margin: 0 auto 22px;
+  max-width: 780px;
+  min-height: 90px;
+}
+.newsletter {
+  max-width: 720px;
+  text-align: center;
+}
+.newsletter h2 {
+  margin-bottom: 22px;
+}
+.newsletter form {
+  display: flex;
+  margin: 32px auto 10px;
+  max-width: 600px;
+}
+.newsletter input {
+  border: none;
+}
+.newsletter small {
+  color: #666;
+}
+.blogPhoto {
+  overflow: hidden;
+  display: block;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+.blogPhoto:hover img {
+  transform: scale(1.06);
+}
+.stories p {
+  color: #707070;
+  font-size: 14px;
+  line-height: 24px;
+  margin: 12px 0;
+}
+.stories h4 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+.stories em,
+.stories a:hover {
+  color: #73922d;
+}
+.promos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 120px;
+}
+.promos a {
+  background: center/cover url("../images/banner/1.jpg");
+  aspect-ratio: 1.8;
+  color: white;
+  padding-left: 58%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  font-size: min(3vw, 38px);
+  font-weight: bold;
+  line-height: 1.15;
+}
+.promos a + a {
+  background-image: url("../images/banner/2.jpg");
+  color: #444;
+  padding-left: 8%;
+  display: block;
+  padding-top: 16%;
+}
+.promos small,
+.promos span {
+  display: block;
+}
+.promos span {
+  margin-top: 18px;
+  font-size: min(1vw, 13px);
+}
+.promos em,
+.promos a + a span {
+  color: #e11515;
+  font-style: normal;
+}
+.promos a + a span {
+  border: none;
+  padding: 0;
+}
+
+.promos span {
+  padding: 8px 22px;
+  letter-spacing: 0;
+}
+@keyframes slide-in {
+  from {
+    opacity: 0.25;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.slide-in {
+  animation: slide-in 0.42s linear;
+}

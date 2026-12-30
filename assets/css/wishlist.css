@@ -1,0 +1,7 @@
+.favorites a {
+  flex-basis: 35%;
+  justify-content: start;
+}
+.favorites [data-remove]:hover {
+  text-decoration: underline;
+}
