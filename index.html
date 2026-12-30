@@ -1,24 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <title>Document</title>
-</head>
-<body>
-    <div class="container">
-        <header>
-            <div class="media">
-                <a href="http://facebook.com"><i class="fa-brands fa-facebook"></i></a>
-                <a href="http://twitter.com"><i class="fa-brands fa-twitter"></i></a>
-                <a href="http://linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="http://instagram.com"><i class="fa-brands fa-instagram"></i></a>
-                <a href="http://pinterest.com"><i class="fa-brands fa-pinterest"></i></a>
-            </div>
-        </header>
-        <main></main>
-        <footer></footer>
-    </div>
-</body>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Christ</title>
+
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <script defer src="assets/js/product.js"></script>
+    <script defer src="assets/js/storage.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/home.js"></script>
+  </head>
+
+  <body data-page="index">
+    <header></header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div>
+          <h2>Save 25%</h2>
+          <h1>Christmas Sale</h1>
+          <p>Save 25% on Christmas gifts.</p>
+          <a href="shop.html">Learn More</a>
+        </div>
+
+        <fieldset class="dots" aria-label="Christmas slides"></fieldset>
+      </section>
+
+      <!-- Promotions -->
+      <section class="wrap promos">
+        <a href="shop.html">
+          <small>Gifts</small>
+          Christmas
+          <span>Shop now</span>
+        </a>
+
+        <a href="shop.html">
+          <small>Save <em>25%</em></small>
+          <em>Offer</em> Christmas
+          <span>Shop now</span>
+        </a>
+      </section>
+
+      <!-- Products -->
+      <section class="wrap block">
+        <h2 class="heading">Featured Products</h2>
+        <div class="products"></div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="review block">
+        <h2 class="heading">Customer Reviews</h2>
+
+        <div aria-live="polite">
+          <img src="assets/images/testimonial/1.jpg" alt="">
+          <blockquote></blockquote>
+          <h3></h3>
+        </div>
+
+        <fieldset class="dots" aria-label="Customer reviews"></fieldset>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="wrap newsletter block">
+        <h2 class="heading">Newsletter</h2>
+        <p>Sign up for holiday offers.</p>
+
+        <form>
+          <input
+            type="email"
+            placeholder="Enter your email address"
+            aria-label="Email address"
+            required
+          >
+          <button class="action">Subscribe</button>
+        </form>
+
+        <small role="status">Demo only. Your email stays in this browser.</small>
+      </section>
+
+      <!-- Blog -->
+      <section id="blog" class="block">
+        <div class="wrap">
+          <h2 class="heading">Christmas Blog</h2>
+
+          <div class="stories">
+            <article>
+              <a class="blogPhoto" href="https://htmldemo.net/christ/christ/blog-details.html">
+                <img src="assets/images/blog/1.jpg" alt="Christmas Blog">
+              </a>
+
+              <p>Published on: 25 May 2017</p>
+
+              <h4>
+                <a href="https://htmldemo.net/christ/christ/blog-details.html">
+                  If you are going to use a passage.
+                </a>
+              </h4>
+
+              <a href="https://htmldemo.net/christ/christ/blog-details.html">
+                <em>Read More</em>
+              </a>
+            </article>
+
+            <article>
+              <a class="blogPhoto" href="https://htmldemo.net/christ/christ/blog-details.html">
+                <img src="assets/images/blog/2.jpg" alt="Christmas Blog">
+              </a>
+
+              <p>Published on: 25 May 2017</p>
+
+              <h4>
+                <a href="https://htmldemo.net/christ/christ/blog-details.html">
+                  Ut enim ad minima veniam, quis.
+                </a>
+              </h4>
+
+              <a href="https://htmldemo.net/christ/christ/blog-details.html">
+                <em>Read More</em>
+              </a>
+            </article>
+
+            <article>
+              <a class="blogPhoto" href="https://htmldemo.net/christ/christ/blog-details.html">
+                <img src="assets/images/blog/3.jpg" alt="Christmas Blog">
+              </a>
+
+              <p>Published on: 25 May 2017</p>
+
+              <h4>
+                <a href="https://htmldemo.net/christ/christ/blog-details.html">
+                  At vero eos et accusamus et iusto.
+                </a>
+              </h4>
+
+              <a href="https://htmldemo.net/christ/christ/blog-details.html">
+                <em>Read More</em>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </body>
 </html>
