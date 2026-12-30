@@ -1,0 +1,50 @@
+main {
+  background: white;
+}
+.contact {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 44px;
+  width: min(891px, 100% - 84px);
+  margin: 120px auto -190px;
+  position: relative;
+  z-index: 1;
+  background: white;
+  padding: 70px;
+  box-shadow: 0 0 10px #0002;
+  font-size: 14px;
+}
+.contact h2 {
+  font-weight: 400;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+.contact form {
+  border-left: 1px solid #eee;
+  padding-left: 60px;
+}
+.contact input,
+.contact textarea {
+  padding: 7px 17px;
+  border: 1px solid #e9e9e9;
+  margin-bottom: 8px;
+}
+.contact button {
+  padding: 10px 44px;
+}
+address {
+  font-style: normal;
+  line-height: 2;
+  margin: 20px 0;
+}
+.contact p,
+address {
+  color: #777;
+}
+iframe {
+  display: block;
+  width: 100%;
+  height: 570px;
+  border: none;
+  background: #e5e9ee;
+}
