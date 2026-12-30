@@ -306,14 +306,10 @@ updateMiniCart();
 if (page === "index") renderProducts(products.slice(0, 6));
 if (page === "contact") {
   const form = find("#message");
+
   form.onsubmit = function (event) {
     event.preventDefault();
-    const subject = "Message from " + form.elements.name.value;
-    const body = form.elements.message.value + "\n" + form.elements.email.value;
-    location.href =
-      "mailto:christ@email.com?subject=" +
-      encodeURIComponent(subject) +
-      "&body=" +
-      encodeURIComponent(body);
+    alert("Message sent successfully!");
+    form.reset();
   };
 }

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Contact | Christ</title>
@@ -13,72 +14,61 @@
     <script defer src="assets/js/product.js"></script>
     <script defer src="assets/js/storage.js"></script>
     <script defer src="assets/js/main.js"></script>
-  </head>
+</head>
 
-  <body data-page="contact">
+<body data-page="contact">
     <header></header>
 
     <main>
-      <h1 class="banner">Contact Us</h1>
+        <h1 class="banner">Contact Us</h1>
 
-      <section class="wrap block contact">
-        <div>
-          <h2>Contact Info</h2>
+        <div class="contact-map">
+            <iframe src="https://www.google.com/maps?q=Dhaka,Bangladesh&output=embed" title="Store Location"
+                loading="lazy" allowfullscreen>
+            </iframe>
 
-          <p>
-            If you have any questions about our products or services,
-            please feel free to contact us.
-          </p>
+            <section class="wrap block contact">
+                <div>
+                    <h2>Contact Info</h2>
 
-          <address>
-            <b>Address:</b> House 09, Road 3, Dhaka
-            <br />
+                    <p>
+                        If you have any questions about our products or services,
+                        please feel free to contact us.
+                    </p>
 
-            <b>Email:</b>
-            <a href="mailto:christ@email.com">christ@email.com</a>
-            <br />
+                    <address>
+                        <b>Address:</b> House 09, Road 3, Dhaka
+                        <br />
 
-            <b>Phone:</b>
-            <a href="tel:+9985478565">+99 854 785 65</a>
-          </address>
+                        <b>Email:</b>
+                        <a href="mailto:christ@email.com">christ@email.com</a>
+                        <br />
 
-          <div class="social"></div>
+                        <b>Phone:</b>
+                        <a href="tel:+9985478565">+99 854 785 65</a>
+                    </address>
+
+                    <div class="social"></div>
+                </div>
+
+                <form id="message">
+                    <h2>Send Your Message</h2>
+
+                    <input type="text" name="name" placeholder="Your Name" required />
+
+                    <input type="email" name="email" placeholder="Your Email" required />
+
+                    <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+
+                    <button type="submit" class="action">
+                        Submit
+                    </button>
+                </form>
+            </section>
         </div>
-
-        <form id="message">
-          <h2>Send Your Message</h2>
-
-          <input
-            type="text"
-            name="name"
-            placeholder="Your Name"
-            aria-label="Your Name"
-            required
-          />
-
-          <input
-            type="email"
-            name="email"
-            placeholder="Your Email"
-            aria-label="Your Email"
-            required
-          />
-
-          <textarea
-            name="message"
-            placeholder="Your Message"
-            aria-label="Your Message"
-            rows="6"
-            required
-          ></textarea>
-
-          <button type="submit" class="action">
-            Send Message
-          </button>
-        </form>
-      </section>
     </main>
 
     <footer></footer>
-  </body>
+</body>
+
 </html>
