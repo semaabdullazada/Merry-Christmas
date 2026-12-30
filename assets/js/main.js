@@ -137,9 +137,7 @@ find("footer").innerHTML = `
   </p>
   </section>
   </div>
-<div class="credit">Powered by <a href="https://hastech.company/">HasTech</a>. <small>Icons by <a href="https://www.flaticon.com/uicons">Flaticon</a>
-  </small>
-  </div>`;
+`;
 // Açıq səhifənin menyudakı adını qırmızı reng
 let activeMenu = page;
 if (page === "product-detail") activeMenu = "shop";
