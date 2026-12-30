@@ -55,3 +55,8 @@ function addToCart(id, count = 1) {
   setCount("cart", id, (readList("cart")[id] || 0) + count);
   notify(productById(id).name + " added to cart");
 }
+
+function addToWishlist(id) {
+  setCount("wishlist", id, 1);
+  notify(productById(id).name + " added to wishlist");
+}
